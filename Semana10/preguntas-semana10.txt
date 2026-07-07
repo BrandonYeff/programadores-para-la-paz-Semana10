@@ -1,0 +1,11 @@
+Pregunta 1 ¿qué es un backlog en un proyecto de software?
+respuesta: B. Una lista priorizada de tareas o funcionalidades por desarrollar
+
+Pregunta 2 ¿qué describe mejor una historia de usuario?
+respuesta: B. Una forma breve de expresar que necesita un usuario y para que lo necesita
+
+Pregunta 3 ¿Cuál es el propósito principal de n8n en esta semana?
+respuesta: B. Automatizar tareas repetitivas y notificaciones de seguimiento no sensibles
+
+Pregunta 4 ¿Para qué puede servir Telegram en esta semana?
+respuesta: B. Como canal de coordinación, convocatoria y notificación comunitaria.

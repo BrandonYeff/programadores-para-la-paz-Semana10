@@ -1,0 +1,16 @@
+- ¿Qué evento activa el flujo?
+- ¿Qué mensaje se enviaría a Telegram?
+- ¿Qué información no debería enviarse por seguridad? 
+
+	Cuando una solicitud cambia al estado "Pendiente de revisión"
+
+	Acción:
+	n8n envía una notificación al grupo de trabajo mediante Telegram.
+
+	Mensaje:
+	"Hay una nueva solicitud pendiente de revisión. Ingrese a la plataforma para
+	consultarla"
+
+	Información que no debe enviarse:
+	Datos personales, números de identificación, direcciones, teléfonos, contraseñas o
+	cualquier otra información sensible.

@@ -1,0 +1,12 @@
+1. ¿Qué 2 tareas del backlog harías primero?
+R//: Las 2 tareas que realizaria primero son:
+	- Crear la opción para que los ciudadanos envíen solicitudes.
+	- Permitir que el administracor las pueda asignar a un responsable.
+
+2. ¿Por qué son las más importantes?
+R//: Las cosidero las más importantes porque son la base para que el sistema pueda empezar
+     a funcionar y organizar el trabajo.
+
+3. ¿Qué significa para ti que una tarea esté "terminada"?
+R//: Para mí una tarea está terminada cuando cumple con lo que se pidío, cuando se probó
+     y funciona correctamente y cuando quedó guardada y documentada en el repositorio

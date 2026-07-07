@@ -1,0 +1,10 @@
+1. Como ciudadano quiero recibir una confirmación cuando envíe una solicitud para saber que
+	fue registrada correctamente.
+2. Como revisor quiero clasificar las solicitudes según su tipo para atender primero las 
+	más urgentes.
+3. Como administrador quiero asignar cada solicitud al responsable correspondiente para
+	organizar mejor el trabajo.
+4. Como miembro del equipoo quiero ver un historial de cambios de cada caso para conocer
+	su seguimiento.
+5. Como ciudadano quiero recibir una notificación cuando el estado de mi solicitud cambie
+	para estar informado del proceso
